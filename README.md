@@ -2,7 +2,7 @@
 
 ### 👩‍💻 Bilgisayar Mühendisliği Öğrencisi & Geliştirici
 
-[![Web Sitem](https://img.shields.io/badge/WEB_SİTEM-GİRİŞ-4CAF50?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sysoftware.com.tr)
+[![Web Sitem](https://img.shields.io/badge/WEB_SİTEM-4CAF50?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sysoftware.com.tr)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 [![Medium](https://img.shields.io/badge/MEDIUM-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/)
 
