@@ -1,16 +1,21 @@
-## Hi there 👋
+# Merhaba, Ben Selin! 👋
 
-<!--
-**Selinylmzs/Selinylmzs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 Bilgisayar Mühendisliği Öğrencisi & Geliştirici
 
-Here are some ideas to get you started:
+[![Web Sitem](https://img.shields.io/badge/WEB_SİTEM-sysoftware.com.tr-4CAF50?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sysoftware.com.tr)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![Medium](https://img.shields.io/badge/MEDIUM-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📌 Hakkımda
+* 🎓 **Bilgisayar Mühendisliği** 3. Sınıf öğrencisiyim.
+* 🛡️ **Siber Güvenlik**, ağ sistemleri ve güvenli yazılım mimarilerine ilgi duyuyor; bu alanlarda kendimi geliştiriyorum.
+* 🚀 Web uygulamaları, mobil projeler ve interaktif platformlar geliştiriyorum.
+* 🌐 Yayındaki Projelerim: **[sysoftware.com.tr](https://sysoftware.com.tr)** & **[ehliyet.sysoftware.com.tr](https://ehliyet.sysoftware.com.tr)**.
+* ✍️ Ağ protokolleri, siber güvenlik ve yazılım dünyası üzerine teknik içerikler üretiyorum.
+
+---
+
+### 🛠️ Teknolojiler & Araçlar
+`Cybersecurity` `Kali Linux` `Nmap` `Wireshark` `Kotlin` `Jetpack Compose` `JavaScript` `HTML5` `CSS3` `Git & GitHub` `Vercel`
