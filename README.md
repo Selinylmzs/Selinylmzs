@@ -2,7 +2,7 @@
 
 ### 👩‍💻 Bilgisayar Mühendisliği Öğrencisi & Geliştirici
 
-[![Web Sitem](https://img.shields.io/badge/WEB_SİTEM-sysoftware.com.tr-4CAF50?style=for-the-badge&logo=googlechrome&logoColor=white)]
+[![Web Sitem](https://img.shields.io/badge/WEB_SİTEM-PORTFOLYO-4CAF50?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sysoftware.com.tr)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 [![Medium](https://img.shields.io/badge/MEDIUM-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/)
 
@@ -12,7 +12,7 @@
 * 🎓 **Bilgisayar Mühendisliği** 3. Sınıf öğrencisiyim.
 * 🛡️ **Siber Güvenlik**, ağ sistemleri ve güvenli yazılım mimarilerine ilgi duyuyor; bu alanlarda kendimi geliştiriyorum.
 * 🚀 Web uygulamaları, mobil projeler ve interaktif platformlar geliştiriyorum.
-* 🌐 Yayındaki Projelerim: **[sysoftware.com.tr](https://sysoftware.com.tr)** & **[ehliyet.sysoftware.com.tr](https://ehliyet.sysoftware.com.tr)**.
+* 🌐 Yayındaki Projelerim: **[Kişisel Portfolyo](https://sysoftware.com.tr)** & **[Ehliyet Sınav Platformu](https://ehliyet.sysoftware.com.tr)**.
 * ✍️ Ağ protokolleri, siber güvenlik ve yazılım dünyası üzerine teknik içerikler üretiyorum.
 
 ---
